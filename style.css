@@ -1,0 +1,42 @@
+        </style>
+
+</head>
+<body>
+
+<header>
+    <h1>Es Buah Segar Sikemplong</h1>
+    <p>Segar, manis, dan cocok untuk cuaca panas!</p>
+</header>
+
+<div class="container">
+
+    <div class="product-card">
+        <img src="es buah.jpeg" alt="Es Buah Segar">
+        <h2>Es Buah Super Segar</h2>
+        <p>Es buah dengan campuran buah-buahan segar, susu, dan sirup premium.</p>
+        <h3>Harga: Rp 8.000 / cup</h3>
+
+        <!-- Tombol WhatsApp -->
+        <a class="wa-button" href="https://wa.me/6287736558496?text=Halo%20kak%2C%20saya%20mau%20pesan%20es%20buah" target="_blank">
+            Pesan via WhatsApp
+        </a>
+    </div>
+
+    <h2>Lokasi Kami</h2>
+    <p>Klik peta di bawah untuk membuka Google Maps:</p>
+
+    <!-- Google Maps Embed -->
+    <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3955.278586308442!2d109.902!3d-7.341!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e708ffc37f10351%3A0x1bcd7c22df4e7260!2sSikemplong%2C%20Plantungan%2C%20Kendal!5e0!3m2!1sid!2sid!4v000000">
+    </iframe>
+
+</div>
+
+<footer>
+    &copy: 2025 Es Buah Sikemplong. Dibuat dengan ❤️
+</footer>  
+
+</body>
+</html>
+
+
